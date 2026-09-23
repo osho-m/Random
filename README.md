@@ -25,3 +25,16 @@ jupyter lab
 ```
 
 The TensorFlow, NLTK, and WordCloud dependencies are only needed for the notebooks that import them; the probability and basic scikit-learn examples have a smaller dependency surface.
+
+## Data files
+
+The repository contains notebooks, not the CSV inputs referenced in several of them. Place the following files alongside the relevant notebook before running all cells:
+
+| Notebook | Expected input filename |
+| --- | --- |
+| `Classification Model Evaluation.ipynb` | `Youtube01-Psy.csv` |
+| `Process of NLP.ipynb` | `IMDB Dataset.csv` |
+| `Save a Machine Learning Model.ipynb` | `student-mat.csv` |
+| `Video Game Sales Prediction Model .ipynb` | `vgsales.csv` |
+
+Review the licence and provenance of each dataset before downloading or redistributing it.
