@@ -38,3 +38,12 @@ The repository contains notebooks, not the CSV inputs referenced in several of t
 | `Video Game Sales Prediction Model .ipynb` | `vgsales.csv` |
 
 Review the licence and provenance of each dataset before downloading or redistributing it.
+
+## Running a notebook
+
+1. Launch JupyterLab from the activated environment and open one notebook at a time.
+2. Select the environment's Python kernel, add any required CSV beside the notebook, and run cells from top to bottom.
+3. For `Process of NLP.ipynb`, allow the first run to download NLTK stopwords when prompted.
+4. Use **Restart Kernel and Run All Cells** after changing a dataset or preprocessing step so results are not mixed with stale variables.
+
+The notebooks are learning artifacts, so running a focused notebook is usually more useful than treating the directory as one pipeline.
