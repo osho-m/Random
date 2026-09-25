@@ -47,3 +47,9 @@ Review the licence and provenance of each dataset before downloading or redistri
 4. Use **Restart Kernel and Run All Cells** after changing a dataset or preprocessing step so results are not mixed with stale variables.
 
 The notebooks are learning artifacts, so running a focused notebook is usually more useful than treating the directory as one pipeline.
+
+## Reproducibility and safety notes
+
+- Results can change with the input-data version, package version, or randomized train/test split. Record those details when comparing runs.
+- The notebooks are exploratory examples rather than a packaged training or deployment workflow; inspect preprocessing and evaluation choices before reusing them in another project.
+- `Save a Machine Learning Model.ipynb` uses Python `pickle`. Only load serialized model files you trust, because unpickling untrusted data can execute code.
