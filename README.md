@@ -46,7 +46,7 @@ Review the licence and provenance of each dataset before downloading or redistri
 3. For `Process of NLP.ipynb`, allow the first run to download NLTK stopwords when prompted.
 4. Use **Restart Kernel and Run All Cells** after changing a dataset or preprocessing step so results are not mixed with stale variables.
 
-The notebooks are learning artifacts, so running a focused notebook is usually more useful than treating the directory as one pipeline.
+To try an example without downloading a CSV, open [the Bernoulli notebook](bernoulli_distribution.ipynb). It needs only SciPy and Matplotlib in your notebook environment.
 
 ## Reproducibility and safety notes
 
