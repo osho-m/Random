@@ -7,10 +7,10 @@ An exploratory collection of short notebooks covering probability, classical mac
 | Notebook | Focus |
 | --- | --- |
 | `bernoulli_distribution.ipynb` | Visualizes and explores the Bernoulli distribution with SciPy. |
-| `Classification Model Evaluation.ipynb` | Builds and evaluates a text classifier from a CSV dataset. |
+| [Classification Model Evaluation](Classification%20Model%20Evaluation.ipynb) | Classifies YouTube comments. See [how to plot the ROC curve from probabilities](docs/roc.md). |
 | `Flow of  Neural Network.ipynb` | Introduces a simple TensorFlow-based neural-network workflow. |
 | `Process of NLP.ipynb` | Walks through text preprocessing, feature extraction, and classification. |
-| `Save a Machine Learning Model.ipynb` | Fits a linear-regression model and serializes it with `pickle`. |
+| [Save a Machine Learning Model](Save%20a%20Machine%20Learning%20Model.ipynb) | Fits a linear model to student grades. See [how to check the saved model](docs/model-check.md). |
 | `Video Game Sales Prediction Model .ipynb` | Explores video-game sales data and fits a regression model. |
 
 ## Environment
@@ -46,7 +46,11 @@ Review the licence and provenance of each dataset before downloading or redistri
 3. For `Process of NLP.ipynb`, allow the first run to download NLTK stopwords when prompted.
 4. Use **Restart Kernel and Run All Cells** after changing a dataset or preprocessing step so results are not mixed with stale variables.
 
-To try an example without downloading a CSV, open [the Bernoulli notebook](bernoulli_distribution.ipynb). It needs only SciPy and Matplotlib in your notebook environment.
+## Check the probability plots without a CSV
+
+Open [the Bernoulli notebook](bernoulli_distribution.ipynb) with SciPy and Matplotlib installed. At `p = 0.7` the probability mass at zero is 0.3 and at one is 0.7. The cumulative plot ends at 1 because it adds both probabilities. The last cell draws 100 samples, so the number of ones varies.
+
+Several plotting cells set `p` back to `0.7`. To compare another value across all plots, keep the first assignment and remove the later assignments in a copy.
 
 ## Reproducibility and safety notes
 
